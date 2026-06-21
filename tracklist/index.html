@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tracklist</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  
+  <header>
+    <h1>TRACKLIST</h1>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Álbuns</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  
+  <section id="inicio" class="banner">
+    <h2>Registre as músicas que você já ouviu.</h2>
+    <h2>Salve aquelas que você quer ouvir.</h2>
+    <h2>Conte aos seus amigos o que você achou.</h2>
+    <p>A rede social para amantes de música.</p>
+    <button><a href="formulario/registre-se.html">Comece já</a></button>
+  </section>
+
+  
+  <section id="sobre" class="sobre">
+    <h3>Sobre o Tracklist</h3>
+    <p>
+      O Tracklist é um site feito para quem ama música e quer guardar tudo
+      que já ouviu. A ideia é parecida com sites de avaliação de filmes,
+      só que em vez de filmes, aqui você avalia álbuns de música.
+    </p>
+    <p>
+      Por aqui você pode dar uma nota de 1 a 5 estrelas para os álbuns,
+      escrever uma resenha contando o que achou, e ver os lançamentos
+      mais recentes que outras pessoas avaliaram.
+    </p>
+    <p>
+      Esse projeto foi desenvolvido como trabalho da disciplina de
+      Engenharia de Software, usando apenas HTML, CSS e Javascript puro.
+    </p>
+  </section>
+
+ 
+  <section id="projetos" class="albuns">
+    <h3>Álbuns avaliados recentemente</h3>
+
+    <div class="grade-albuns" id="grade">
+      <!-- os cards vão ser criados pelo JavaScript -->
+    </div>
+  </section>
+  
+
+  
+  <div id="modal" class="modal-fundo">
+    <div class="modal-caixa">
+      <span class="fechar" onclick="fecharModal()">X</span>
+      <img id="modalImg" src="" alt="capa">
+      <h3 id="modalTitulo"></h3>
+      <p id="modalArtista"></p>
+
+      <p>Sua nota:</p>
+      <div id="modalEstrelas">
+        <span onclick="darNota(1)">★</span>
+        <span onclick="darNota(2)">★</span>
+        <span onclick="darNota(3)">★</span>
+        <span onclick="darNota(4)">★</span>
+        <span onclick="darNota(5)">★</span>
+      </div>
+
+      <p>Resenha:</p>
+      <textarea id="modalResenha" rows="4" placeholder="Escreva o que você achou..."></textarea>
+
+      <button onclick="salvarAvaliacao()">Salvar</button>
+    </div>
+  </div>
+
+
+  <section id="contato" class="contato">
+    <h3>Contato</h3>
+    <p>Tem alguma sugestão ou encontrou algum problema? Fale com a gente.</p>
+
+    <form id="formContato">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" placeholder="Digite seu nome">
+      <span class="erro" id="erroNome"></span>
+
+      <label for="email">E-mail:</label>
+      <input type="text" id="email" placeholder="Digite seu e-mail">
+      <span class="erro" id="erroEmail"></span>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" rows="4" placeholder="Escreva sua mensagem"></textarea>
+      <span class="erro" id="erroMensagem"></span>
+
+      <button type="button" onclick="enviarFormulario()">Enviar</button>
+    </form>
+
+    <p id="mensagemSucesso" class="sucesso"></p>
+  </section>
+
+  <footer>
+    <p>Trabalho de Engenharia de Software - Tracklist</p>
+  </footer>
+
+  <script src="java/dados.js"></script>
+  <script src="java/montarCards.js"></script>
+  <script src="java/abrirModal.js"></script>
+  <script src="java/fecharModal.js"></script>
+  <script src="java/darNota.js"></script>
+  <script src="java/salvarAvaliacao.js"></script>
+  <script src="java/validarFormulario.js"></script>
+  <script src="java/enviarFormulario.js"></script>
+  <script src="java/principal.js"></script>
+</body>
+</html>

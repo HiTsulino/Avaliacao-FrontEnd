@@ -1,0 +1,47 @@
+body {
+  background-color: #121212;
+  font-family: Arial, sans-serif;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+section {
+  padding: 50px 30px;
+  max-width: 500px ;
+  margin: 0 auto;
+}
+
+section h3 {
+  color: #d4520a;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+section label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+section input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  background-color: #222222;
+  color: white;
+  border: 1px solid #444444;
+}
+
+section button {
+  width: 104%;
+  padding: 12px;
+  background-color: #d4520a;
+  color: white;
+  border: none;
+  cursor: pointer;
+
+}
+
+section button:hover {
+  background-color: #b8460a;
+}

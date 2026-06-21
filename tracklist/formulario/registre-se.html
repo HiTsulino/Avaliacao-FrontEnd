@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registre-se</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <section>
+  <h3>Crie sua conta</h3>
+
+  <form id="formCadastro">
+    <label>Nome completo:</label>
+    <input type="text" id="cadNome">
+
+    <label>Nome de usuário:</label>
+    <input type="text" id="cadUsuario">
+
+    <label>E-mail:</label>
+    <input type="text" id="cadEmail">
+
+    <label>Data de nascimento:</label>
+    <input type="date" id="cadNascimento">
+
+    <label>Gênero musical favorito:</label>
+    <input type="text" id="cadGenero">
+
+    <label>Senha:</label>
+    <input type="password" id="cadSenha">
+
+    <button type="button" onclick="cadastrarUsuario()">
+      Criar Conta
+    </button>
+  </form>
+
+  <p id="mensagemCadastro"></p>
+</section>
+<script src="cadastrar.js"></script>
+</body>
